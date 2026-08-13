@@ -26,7 +26,7 @@ const AboutPage = () => {
       "@type": "AboutPage",
       "name": "About SolvePrint",
       "description": "Learn about SolvePrint London - local photocopier specialists serving 500+ businesses",
-      "url": `${import.meta.env.VITE_SITE_URL || 'https://example.com'}/about`,
+      "url": `${import.meta.env.VITE_SITE_URL || 'https://solveprint.co.uk'}/about`,
       "mainEntity": {
         "@type": "Organization",
         "name": "SolvePrint",

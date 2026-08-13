@@ -56,7 +56,7 @@ const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2" onClick={closeAllMenus}>
             <img
-              src="https://static.readdy.ai/image/f15526e75951620ae140ea44a14d8a91/d89d940ac43f41ac1ad9cb91b82fc41f.png"
+              src="/solveprint-logo.png"
               alt="SolvePrint"
               className="h-20 w-auto"
             />

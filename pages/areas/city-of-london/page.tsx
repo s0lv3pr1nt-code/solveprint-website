@@ -20,7 +20,7 @@ const CityOfLondonPage = () => {
   const [submitStatus, setSubmitStatus] = useState('');
 
   useEffect(() => {
-    document.title = 'Managed Print Services City of London | Financial Compliance | Secure Printing | PrintIQ London';
+    document.title = 'Managed Print Services City of London | Financial Compliance | Secure Printing | SolvePrint';
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {

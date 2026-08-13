@@ -20,7 +20,7 @@ const CanaryWharfPage = () => {
   const [submitStatus, setSubmitStatus] = useState('');
 
   useEffect(() => {
-    document.title = 'Photocopier Leasing Canary Wharf | Corporate Headquarters | Premium Support | PrintIQ London';
+    document.title = 'Photocopier Leasing Canary Wharf | Corporate Headquarters | Premium Support | SolvePrint';
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {

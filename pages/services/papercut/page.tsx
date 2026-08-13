@@ -660,7 +660,7 @@ const PaperCutPage = () => {
           "description": "Professional PaperCut MF implementation with secure print software, cost recovery, follow-me printing, and comprehensive user tracking for London businesses.",
           "provider": {
             "@type": "Organization",
-            "name": "PrintIQ London",
+            "name": "SolvePrint",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "London",

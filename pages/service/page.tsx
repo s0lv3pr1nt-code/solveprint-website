@@ -27,7 +27,7 @@ const ServicePage = () => {
       "@type": "Service",
       "name": "Photocopier Repair and Maintenance Services",
       "description": "Professional photocopier repair and maintenance services across London",
-      "url": `${import.meta.env.VITE_SITE_URL || 'https://example.com'}/service`,
+      "url": `${import.meta.env.VITE_SITE_URL || 'https://solveprint.co.uk'}/service`,
       "provider": {
         "@type": "LocalBusiness",
         "name": "SolvePrint",

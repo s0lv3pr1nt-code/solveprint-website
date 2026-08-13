@@ -154,14 +154,14 @@ const ManagedPrintServicesPage = () => {
             "description": "Reduce printing costs by 40% with our comprehensive managed print services. Expert print fleet management across London with 4-hour support guarantee.",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "PrintIQ London",
+              "name": "SolvePrint",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "London",
                 "addressCountry": "UK"
               },
               "telephone": "07743730963",
-              "url": "https://printiq-london.co.uk"
+              "url": "https://solveprint.co.uk"
             },
             "areaServed": {
               "@type": "City",

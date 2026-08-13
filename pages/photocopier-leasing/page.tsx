@@ -196,14 +196,14 @@ const PhotocopierLeasingPage = () => {
               "Flexible photocopier leasing and rental solutions in London. From 1-day rentals to 5-year leases. All-inclusive packages with maintenance and support.",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "PrintIQ London",
+              "name": "SolvePrint",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "London",
                 "addressCountry": "UK"
               },
               "telephone": "07743730963",
-              "url": "https://printiq-london.co.uk"
+              "url": "https://solveprint.co.uk"
             },
             "areaServed": {
               "@type": "City",

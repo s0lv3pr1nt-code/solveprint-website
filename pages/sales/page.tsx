@@ -27,7 +27,7 @@ const SalesPage = () => {
       "@type": "Product",
       "name": "Konica Minolta Photocopiers and Printers",
       "description": "Professional photocopiers and multifunction printers for London businesses",
-      "url": `${import.meta.env.VITE_SITE_URL || 'https://example.com'}/sales`,
+      "url": `${import.meta.env.VITE_SITE_URL || 'https://solveprint.co.uk'}/sales`,
       "brand": {
         "@type": "Brand",
         "name": "Konica Minolta"

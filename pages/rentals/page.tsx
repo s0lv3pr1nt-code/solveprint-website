@@ -26,7 +26,7 @@ const RentalsPage = () => {
       "@type": "Service",
       "name": "Photocopier Rental and Leasing Services",
       "description": "Flexible photocopier rental and leasing solutions for London businesses",
-      "url": `${import.meta.env.VITE_SITE_URL || 'https://example.com'}/rentals`,
+      "url": `${import.meta.env.VITE_SITE_URL || 'https://solveprint.co.uk'}/rentals`,
       "provider": {
         "@type": "LocalBusiness",
         "name": "SolvePrint",
@@ -318,7 +318,7 @@ const RentalsPage = () => {
               </div>
             </div>
             <blockquote className="text-2xl sm:text-3xl font-medium text-gray-900 mb-8 leading-relaxed">
-              "PrintIQ London saved our project when our main printer failed. Same-day delivery and setup meant we didn't miss our deadline."
+              "SolvePrint saved our project when our main printer failed. Same-day delivery and setup meant we didn't miss our deadline."
             </blockquote>
             <div className="flex items-center justify-center space-x-4">
               <div className="w-12 h-12 bg-blue-600 rounded-full flex items-center justify-center">

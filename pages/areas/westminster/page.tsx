@@ -158,10 +158,10 @@ const WestminsterPage = () => {
 
       {/* SEO Head */}
       <head>
-        <title>Short-Term Printer Rental Westminster | Political & Government Printing | PrintIQ London</title>
+        <title>Short-Term Printer Rental Westminster | Political & Government Printing | SolvePrint</title>
         <meta name="description" content="Professional short-term printer rental Westminster for government offices, political organizations, and events. Secure document handling, rapid deployment, flexible terms. Call 07743730963." />
         <meta name="keywords" content="printer rental Westminster, government printing, political printing, event hire Westminster, secure document handling" />
-        <link rel="canonical" href="https://printiq-london.com/areas/westminster" />
+        <link rel="canonical" href="https://solveprint.co.uk/areas/westminster" />
         <meta name="geo.region" content="GB-LND" />
         <meta name="geo.placename" content="Westminster, London" />
         <meta name="geo.position" content="51.4994;-0.1245" />
@@ -169,7 +169,7 @@ const WestminsterPage = () => {
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            "name": "PrintIQ London - Westminster",
+            "name": "SolvePrint - Westminster",
             "description": "Short-term printer rental and secure document handling for Westminster government offices and political organizations",
             "address": {
               "@type": "PostalAddress",

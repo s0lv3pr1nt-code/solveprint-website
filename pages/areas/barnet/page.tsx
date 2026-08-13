@@ -20,7 +20,7 @@ const BarnetPage = () => {
   const [submitStatus, setSubmitStatus] = useState('');
 
   useEffect(() => {
-    document.title = 'School Photocopier Lease Barnet | £0.003 B&W £0.03 Colour | Education Printing | PrintIQ London';
+    document.title = 'School Photocopier Lease Barnet | £0.003 B&W £0.03 Colour | Education Printing | SolvePrint';
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {
@@ -175,10 +175,10 @@ const BarnetPage = () => {
 
       {/* SEO Head */}
       <head>
-        <title>School Photocopier Lease Barnet | £0.003 B&W £0.03 Colour | Education Printing | PrintIQ London</title>
+        <title>School Photocopier Lease Barnet | £0.003 B&W £0.03 Colour | Education Printing | SolvePrint</title>
         <meta name="description" content="Affordable school photocopier lease Barnet with unbeatable rates: £0.003 B&W, £0.03 colour. Managed print services for primary, secondary schools. Education specialists. Call 07743730963." />
         <meta name="keywords" content="school photocopier lease Barnet, education printing, school printing Barnet, managed print services schools, photocopier rental Barnet schools" />
-        <link rel="canonical" href="https://printiq-london.com/areas/barnet" />
+        <link rel="canonical" href="https://solveprint.co.uk/areas/barnet" />
         <meta name="geo.region" content="GB-LND" />
         <meta name="geo.placename" content="Barnet, London" />
         <meta name="geo.position" content="51.6252;-0.1517" />
@@ -186,7 +186,7 @@ const BarnetPage = () => {
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            "name": "PrintIQ London - Barnet Schools",
+            "name": "SolvePrint - Barnet Schools",
             "description": "Affordable photocopier leasing and managed print services for Barnet schools with education-specific pricing",
             "address": {
               "@type": "PostalAddress",

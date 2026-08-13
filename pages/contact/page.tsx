@@ -25,7 +25,7 @@ const ContactPage = () => {
       "@type": "ContactPage",
       "name": "Contact SolvePrint London",
       "description": "Contact SolvePrint London for photocopier sales, rental, repair services",
-      "url": `${import.meta.env.VITE_SITE_URL || 'https://example.com'}/contact`,
+      "url": `${import.meta.env.VITE_SITE_URL || 'https://solveprint.co.uk'}/contact`,
       "mainEntity": {
         "@type": "LocalBusiness",
         "name": "SolvePrint",

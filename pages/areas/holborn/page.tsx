@@ -20,7 +20,7 @@ const HolbornPage = () => {
   const [submitStatus, setSubmitStatus] = useState('');
 
   useEffect(() => {
-    document.title = 'Document Management Holborn Legal Firms | DMS Implementation | Paperless Office | PrintIQ London';
+    document.title = 'Document Management Holborn Legal Firms | DMS Implementation | Paperless Office | SolvePrint';
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {

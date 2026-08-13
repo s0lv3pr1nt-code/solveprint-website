@@ -567,7 +567,7 @@ const DocumentManagementPage = () => {
           "description": "Professional document management system implementation, digital workflow solutions, and paperless office transformation for London businesses.",
           "provider": {
             "@type": "Organization",
-            "name": "PrintIQ London",
+            "name": "SolvePrint",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "London",
