@@ -370,7 +370,7 @@ const EducationServicesPage = () => {
                 St. Mary's Primary School
               </h3>
               <p className="text-gray-600 mb-4">
-                "PrintIQ London provided us with free copiers and reduced our printing costs by 40%. The support team is always available when we need them."
+                "SolvePrint provided us with free copiers and reduced our printing costs by 40%. The support team is always available when we need them."
               </p>
               <div className="flex items-center space-x-4 text-sm text-gray-500">
                 <span>• 300 students</span>
@@ -412,7 +412,7 @@ const EducationServicesPage = () => {
                 University of East London
               </h3>
               <p className="text-gray-600 mb-4">
-                "PrintIQ's campus-wide solution handles our high-volume printing needs efficiently while maintaining excellent print quality."
+                "SolvePrint's campus-wide solution handles our high-volume printing needs efficiently while maintaining excellent print quality."
               </p>
               <div className="flex items-center space-x-4 text-sm text-gray-500">
                 <span>• 17,000 students</span>

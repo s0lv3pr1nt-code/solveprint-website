@@ -20,7 +20,7 @@ const ShoreditchPage = () => {
   const [submitStatus, setSubmitStatus] = useState('');
 
   useEffect(() => {
-    document.title = 'Printer Lease Shoreditch Tech | Startup-Friendly Cloud Integration | PrintIQ London';
+    document.title = 'Printer Lease Shoreditch Tech | Startup-Friendly Cloud Integration | SolvePrint';
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {

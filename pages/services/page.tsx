@@ -27,7 +27,7 @@ const ServicesPage = () => {
       "@type": "Service",
       "name": "Complete Office Print Services",
       "description": "Comprehensive office print services and solutions for London businesses",
-      "url": `${import.meta.env.VITE_SITE_URL || 'https://example.com'}/services`,
+      "url": `${import.meta.env.VITE_SITE_URL || 'https://solveprint.co.uk'}/services`,
       "provider": {
         "@type": "LocalBusiness",
         "name": "SolvePrint",

@@ -158,10 +158,10 @@ const LondonBridgePage = () => {
 
       {/* SEO Head */}
       <head>
-        <title>Photocopier Repair London Bridge | 90-Min Response | Riverside Office Support | PrintIQ London</title>
+        <title>Photocopier Repair London Bridge | 90-Min Response | Riverside Office Support | SolvePrint</title>
         <meta name="description" content="Fast photocopier repair London Bridge with 90-minute response. Specialist service for riverside offices, media companies. Expert engineers, same-day repairs. Call 07743730963." />
         <meta name="keywords" content="photocopier repair London Bridge, printer repair Southwark, office equipment service, emergency repair London Bridge, managed print services" />
-        <link rel="canonical" href="https://printiq-london.com/areas/london-bridge" />
+        <link rel="canonical" href="https://solveprint.co.uk/areas/london-bridge" />
         <meta name="geo.region" content="GB-LND" />
         <meta name="geo.placename" content="London Bridge, London" />
         <meta name="geo.position" content="51.5045;-0.0865" />
@@ -169,7 +169,7 @@ const LondonBridgePage = () => {
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            "name": "PrintIQ London - London Bridge Repairs",
+            "name": "SolvePrint - London Bridge Repairs",
             "description": "Fast photocopier repair and managed print services for London Bridge and Southwark businesses",
             "address": {
               "@type": "PostalAddress",

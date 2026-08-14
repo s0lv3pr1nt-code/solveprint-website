@@ -20,7 +20,7 @@ const CroydonPage = () => {
   const [submitStatus, setSubmitStatus] = useState('');
 
   useEffect(() => {
-    document.title = 'Photocopier Repair Croydon Schools | £0.003 B&W £0.03 Colour | Emergency Service | PrintIQ London';
+    document.title = 'Photocopier Repair Croydon Schools | £0.003 B&W £0.03 Colour | Emergency Service | SolvePrint';
     
     const metaDescription = document.querySelector('meta[name="description"]');
     if (metaDescription) {

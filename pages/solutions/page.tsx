@@ -27,7 +27,7 @@ const SolutionsPage = () => {
       "@type": "Service",
       "name": "Custom Business Print Solutions",
       "description": "Tailored print solutions and office technology packages for London businesses",
-      "url": `${import.meta.env.VITE_SITE_URL || 'https://example.com'}/solutions`,
+      "url": `${import.meta.env.VITE_SITE_URL || 'https://solveprint.co.uk'}/solutions`,
       "provider": {
         "@type": "LocalBusiness",
         "name": "SolvePrint",

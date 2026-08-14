@@ -28,7 +28,7 @@ const HomePage = () => {
       "@type": "LocalBusiness",
       "name": "SolvePrint",
       "description": "Professional photocopier sales, rental, leasing and repair services across the UK",
-      "url": `${import.meta.env.VITE_SITE_URL || 'https://example.com'}/`,
+      "url": `${import.meta.env.VITE_SITE_URL || 'https://solveprint.co.uk'}/`,
       "telephone": "07743730963",
       "email": "info@solveprint.co.uk",
       "address": {
